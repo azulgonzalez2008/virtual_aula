@@ -1,0 +1,8 @@
+Flask==2.2.2
+Flask-MySQLdb==1.0.0
+Flask-WTF==1.0.0
+Flask-Login==0.6.2
+SQLAlchemy==1.4.27
+Werkzeug==2.2.2
+Jinja2==3.1.2
+python-dotenv==0.19.2
